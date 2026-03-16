@@ -1,0 +1,8 @@
+[package]
+name = "mkernel_hal"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+mkernel_domain = { path = "../mkernel_domain" }
+mkernel_services = { path = "../mkernel_services" }
